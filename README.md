@@ -15,7 +15,6 @@ I'm a B.Tech student passionate about **Web Development** and **AI**.
 
 ## 🔗 Projects
 - [Miniproject AI](https://github.com/Punya-Pradeep/Miniproject) - My AI project
-- [Portfolio](https://github.com/Punya-Pradeep/Portfolio) - My personal portfolio
 
 ---
 
